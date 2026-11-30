@@ -70,18 +70,18 @@
   };
 
   grok = {
-    version = "1.0.92";
+    version = "1.0.96";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-i19nsk8syaQ0HY4ut/Z+MijX1kftBHUqT5MvcTPlqwg=";
+        hash = "sha256-CfeD6eXjBJ/9F3ST47qJ58lobfrEe9xQAL3yBdaIBTE=";
         platform = "macos-aarch64";
       };
       aarch64-linux = {
-        hash = "sha256-jHTx3GzcG+//a5+q2ga+xM9nWdBPKmDNwo7OX/aWtE8=";
+        hash = "sha256-5EsXB5ZD9W6kJML59UxR+Jp2fQJ2nuG2ojVxF35ypOo=";
         platform = "linux-aarch64";
       };
       x86_64-linux = {
-        hash = "sha256-rdTSAdvywL1gd6Nv61WnaTneMLrkjbsG8WsjB9OM6ss=";
+        hash = "sha256-G0uZ3QV+7QYGWYjARvMEW7PaJ/aYzJouXR+TSwj16h8=";
         platform = "linux-x86_64";
       };
     };

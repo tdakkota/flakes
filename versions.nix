@@ -34,18 +34,18 @@
   };
 
   codex = {
-    version = "0.172.0";
+    version = "0.173.0";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-CXABbUggmgnEA5E5Yp7Xm0oxxePYZOeSwENBnZj6ZGY=";
+        hash = "sha256-EoqsO8ED7JvOuYJFszVNP+sGQpHYDuSJV1O5F0724Tw=";
         target = "aarch64-apple-darwin";
       };
       aarch64-linux = {
-        hash = "sha256-+vF7gHGSfzM0aoBdyMtF3k4IwNdc8OXmjOzdyii4hh4=";
+        hash = "sha256-YH2u05GUpXoM5Ifo3SAQBMdkjioH572n0DonXwPhokw=";
         target = "aarch64-unknown-linux-musl";
       };
       x86_64-linux = {
-        hash = "sha256-Y+OwAGXtf2IWbQUi4X9mPLhmox2A0D5jNlSC7TSh2ZE=";
+        hash = "sha256-nqNmnIh43mV42K2GZTNi2fBrK8KFJHoVhXp/hFzhPew=";
         target = "x86_64-unknown-linux-musl";
       };
     };
@@ -124,15 +124,15 @@
   };
 
   proton-pass = {
-    version = "1.44.1";
+    version = "1.45.0";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha512-yWA6tGLb5c3AJUFNh2lj9j+EwulJ//vrQE/gA7JAsNOkc0xIzs27+aaWWvllHRiF/xk1FelTO5snypqSCNb2hA==";
-        url = "https://proton.me/download/pass/macos/ProtonPass_1.44.1.dmg";
+        hash = "sha512-A442k03Ph3VdQBD6PpcgB6BF/iVn6a/zdNSBrrm5MYI3nNTG6wyYbjyY+nMRT9kdCFhXpPOj+65nHBRbcpoABw==";
+        url = "https://proton.me/download/pass/macos/ProtonPass_1.45.0.dmg";
       };
       x86_64-linux = {
-        hash = "sha512-7CrYOhdyYD5YdSM5ASDwFehRtB2xBTaCxaiBIi0gbcazExhajF0+8Hoift8+egp7B/BYN7U3XR9ZCEtG2H1z3w==";
-        url = "https://proton.me/download/pass/linux/proton-pass_1.44.1_amd64.deb";
+        hash = "sha512-UKl6/ecwdZ6g91O+MFCzvNiq3zZqCEbe+nwJTYf0Z9FfTGYwdTA3V6TMC4QBYgBHxSINIwMOv9P1VaNpYNfLeQ==";
+        url = "https://proton.me/download/pass/linux/proton-pass_1.45.0_amd64.deb";
       };
     };
   };

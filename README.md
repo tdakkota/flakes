@@ -89,16 +89,13 @@ after it is merged, new updates open a new PR. Runs are serialized to avoid
 concurrent writes to the shared branch. One unavailable upstream artifact does
 not block successful updates from other packages, but the run still reports
 failure. A failed check with no changes leaves the existing PR untouched.
-Update PRs mention, assign, and request review from `@tdakkota`, and enable
-automatic merging with a merge commit. Approve the PR once its changes look right; GitHub
-merges it after the required `flake-check` and `go` jobs pass. New commits
-dismiss stale approvals, so refreshed updates require another approval.
-CI runs when a review is submitted, including approval. This starts checks for
-bot-created PRs without a separate workflow approval or a personal access token.
+Update PRs notify `@tdakkota` and enable auto-merge with a merge commit.
+Use **Approve workflows to run** on the PR. GitHub merges it after the
+required `flake-check` and `go` jobs pass.
 
 Repository settings must allow auto-merge and GitHub Actions PR creation.
-The `main` branch requires one approving review and both CI checks; admins
-retain their ability to push directly.
+The `main` branch requires both CI checks and zero approving reviews.
+Admins retain their ability to push directly.
 Vibe and Vibe ACP track releases independently and select only stable releases
 that publish every supported platform's binary. Proton Pass selects the newest
 stable version present in both the Linux and macOS feeds, waiting for staged

@@ -55,9 +55,8 @@ to fetch except `githubusercontent.com`.
   single PR on `auto/bump-versions`, refreshing it until merged. Runs are
   serialized; successful updates are published even if other packages fail.
   Proton Pass waits for a stable release shared by its Linux and macOS feeds.
-- Update PRs enable auto-merge with merge commits; reviews start CI. `main` requires
-  one approval plus `flake-check` and `go`; new commits dismiss approvals.
-  Admins retain direct push access.
+- Approve CI runs on update PRs. GitHub auto-merges after `flake-check`
+  and `go` pass. `main` requires zero approving reviews.
 - `.github/dependabot.yml` only covers `tools/bump`'s `go.mod` and the
   workflow actions themselves — hence `tools/bump` for everything else.
 

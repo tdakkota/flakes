@@ -475,6 +475,7 @@
               dpkg
               makeWrapper
               asar
+              jq
             ];
 
             dontConfigure = true;
@@ -492,7 +493,8 @@
             preInstall = ''
               asar extract usr/lib/proton-pass/resources/app.asar tmp
               rm usr/lib/proton-pass/resources/app.asar
-              substituteInPlace tmp/.webpack/main/index.js \
+              main=$(jq -er '.main | select(type == "string" and length > 0)' tmp/package.json)
+              substituteInPlace "tmp/$main" \
                 --replace-fail "process.resourcesPath" "'$out/share/proton-pass'"
               asar pack tmp/ usr/lib/proton-pass/resources/app.asar
               rm -fr tmp

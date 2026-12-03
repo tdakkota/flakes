@@ -23,6 +23,10 @@ jobs:
       - name: nix flake check
         run: nix flake check --no-build
 
+      # Evaluation cannot catch changes inside Proton's Electron bundle.
+      - name: Build Proton Pass
+        run: nix build .#proton-pass --no-link
+
       - name: nixfmt --check
         run: nix run nixpkgs#nixfmt -- --check flake.nix versions.nix nix/*.nix packages/throne/*.nix
 

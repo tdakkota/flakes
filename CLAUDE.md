@@ -49,8 +49,8 @@ to fetch except `githubusercontent.com`.
 
 ## CI
 
-- `.github/workflows/ci.yml`: `nix flake check --no-build`, `nixfmt
-  --check`, and Go build/vet/fmt on every push/PR.
+- `.github/workflows/ci.yml`: flake evaluation, a Proton Pass build,
+  formatting, and Go build/vet/tests on pushes to `main` and PRs.
 - `.github/workflows/bump.yml`: runs `tools/bump -write` daily and opens a
   single PR on `auto/bump-versions`, refreshing it until merged. Runs are
   serialized; successful updates are published even if other packages fail.

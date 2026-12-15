@@ -2,18 +2,18 @@
 # Regenerate with: cd tools/bump && go run . -write
 {
   claude-code = {
-    version = "2.1.346";
+    version = "2.1.347";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-ZfTztscy5CB9KuwzpWJC99VhdN5THHasesWvQC3GITY=";
+        hash = "sha256-Xcnaxd7eUmuMn8e4zO68PItzHwv3BbpZtWmJdBKJTlc=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-2l5aK4hsXRMizq638YcAf3+0O+1UIOVw2N5/E20vnvs=";
+        hash = "sha256-3kvDXbmLT+Cev7Iu9AWqL3E7b7UXiVQLgq+Q12XDSHQ=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=";
+        hash = "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k=";
         platform = "linux-x64";
       };
     };
@@ -52,18 +52,18 @@
   };
 
   copilot = {
-    version = "1.0.125";
+    version = "1.0.126";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-mlFq0/eC7mi8nhjWuF6HrEJTxTy/LocVSp2nUFY7PBs=";
+        hash = "sha256-+slT0d8gtCyXBmUfXKMKcjtqvNueJ5wkxnNiglQMmgA=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-jV3ZL86+TGikloNxC9IS/BVqeR798gh8sHyQG8I4V4E=";
+        hash = "sha256-rBuEw5TOyOdH3WxhKNTvnuA7T9Kzq2N8Vj9mZuQsZ+c=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-RuO/vJ14PaTHATpJzZlSij8CqlSWuk57/OY5fT8nQOU=";
+        hash = "sha256-zM0zvl75zN62oyVweaj4+DtiydVnB5y3fQCEvx1m6po=";
         platform = "linux-x64";
       };
     };

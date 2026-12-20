@@ -106,18 +106,18 @@
   };
 
   opencode = {
-    version = "2.6.4";
+    version = "2.6.6";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-78Fm+TpF7e9Py6SYEkbrwQhOLUvDJ3f1ihKBKUNy+wQ=";
+        hash = "sha256-2y6YTxjAa6zAnrgoMnWXBgpSpaW1ZtJHTqzZ63gTz9s=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-FEFsNKi3d6n08WMesXtsTQdcDHuacV1F63eCIXQ3rxk=";
+        hash = "sha256-UDuWc+8tOP8KySUziLnrUaI519Ea8vyDiNmHLgpnu6I=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-3yVR8elct/KiWCZDMDaT+vCdDNoWaJ1fn3sf84C90XA=";
+        hash = "sha256-Zsk5UFovAxJK++RyUBvkGasSxBRYVjrgmTLIvGqlBy4=";
         platform = "linux-x64";
       };
     };

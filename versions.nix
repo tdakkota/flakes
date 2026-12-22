@@ -2,33 +2,33 @@
 # Regenerate with: cd tools/bump && go run . -write
 {
   claude-code = {
-    version = "2.1.353";
+    version = "2.1.355";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-xLWWXdvFoEjwMOSk/8ev5XLIXeET7K8m8e0dvisSXeU=";
+        hash = "sha256-YkL8TIg9YV+kmtBR7+ZLWHm8jVgCUs9eheu2hg7mSFM=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-wKNRA2/DJa8WWUbqYX+AF2Q4i/okrfIR93j8vO+1t1w=";
+        hash = "sha256-kSLngr4a/iR3/GhtOO+CFnCpLVqa4beiSDW/kktNmUc=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-bIu/QfaTYuhKtiv8JhzW0ZHejIwAT+TEqTd05MCN85k=";
+        hash = "sha256-dMVTjd29usxwH1WtqbSfWyh5CSlnj87+fi4MAzHkjrI=";
         platform = "linux-x64";
       };
     };
   };
 
   claude-desktop = {
-    version = "19.39161.4";
+    version = "19.39161.7";
     artifacts = {
       aarch64-linux = {
         arch = "arm64";
-        hash = "sha256-+o6JkTPZ5SVx9f656JgvqSFRtgCUfVx+TuSbsLHUnPU=";
+        hash = "sha256-a8hj212gZk/rOBHifQSpr+auYX0+11FrCS13O8fUSsc=";
       };
       x86_64-linux = {
         arch = "amd64";
-        hash = "sha256-3dYcEzza+8ewJabvAw7+ccL8mft4urOU80bbqKSmhqU=";
+        hash = "sha256-4W42fbkU4pdvYxxobY+usFcvwfeDgtEPM1Jog3MMbbo=";
       };
     };
   };
@@ -106,18 +106,18 @@
   };
 
   opencode = {
-    version = "2.6.6";
+    version = "2.6.7";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-2y6YTxjAa6zAnrgoMnWXBgpSpaW1ZtJHTqzZ63gTz9s=";
+        hash = "sha256-mdTDilOC9/negZ9hNxeMQiVguCIyYbh8ISVXZWX6yEo=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-UDuWc+8tOP8KySUziLnrUaI519Ea8vyDiNmHLgpnu6I=";
+        hash = "sha256-DfqQ2cgLIy0Be20UQyMG5H7Ukeueme/fKowrTiYe4YQ=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-Zsk5UFovAxJK++RyUBvkGasSxBRYVjrgmTLIvGqlBy4=";
+        hash = "sha256-Uoyo8x4SYKwS46GJgidjf+xSVP0ChvC1bb50C4uochc=";
         platform = "linux-x64";
       };
     };

@@ -2,50 +2,50 @@
 # Regenerate with: cd tools/bump && go run . -write
 {
   claude-code = {
-    version = "2.1.355";
+    version = "2.1.357";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-YkL8TIg9YV+kmtBR7+ZLWHm8jVgCUs9eheu2hg7mSFM=";
+        hash = "sha256-xI9nvOelbz7hOSLLA8wOXq9c7WC9I7SzZ9nHfm3J0JE=";
         platform = "darwin-arm64";
       };
       aarch64-linux = {
-        hash = "sha256-kSLngr4a/iR3/GhtOO+CFnCpLVqa4beiSDW/kktNmUc=";
+        hash = "sha256-JMZnOnFpQBF0pXvaiI447Sf6DYgjtiFNuckNkHsoV1Q=";
         platform = "linux-arm64";
       };
       x86_64-linux = {
-        hash = "sha256-dMVTjd29usxwH1WtqbSfWyh5CSlnj87+fi4MAzHkjrI=";
+        hash = "sha256-E6CnOx/6xd0CfWrpFxX+LSP1xk1qSN33C3AS+ezl3GI=";
         platform = "linux-x64";
       };
     };
   };
 
   claude-desktop = {
-    version = "19.39161.7";
+    version = "19.56994.1";
     artifacts = {
       aarch64-linux = {
         arch = "arm64";
-        hash = "sha256-a8hj212gZk/rOBHifQSpr+auYX0+11FrCS13O8fUSsc=";
+        hash = "sha256-HUhQPSheQyd3XlyvW0Avjw+nE37PJguhIXSthii4ZCc=";
       };
       x86_64-linux = {
         arch = "amd64";
-        hash = "sha256-4W42fbkU4pdvYxxobY+usFcvwfeDgtEPM1Jog3MMbbo=";
+        hash = "sha256-biHfmGlmntU1hb8sbRbouNjwel6ybSWfK9OySQ/oh7A=";
       };
     };
   };
 
   codex = {
-    version = "0.179.0";
+    version = "0.180.0";
     artifacts = {
       aarch64-darwin = {
-        hash = "sha256-9d2vfUYHnAEpyWp/M4qqRXINwB/wwnNUwhHnvu7MkzM=";
+        hash = "sha256-X5f30Awi3ngjv9LaVWGg92xER0m3sJF/1v+qM4MZNLE=";
         target = "aarch64-apple-darwin";
       };
       aarch64-linux = {
-        hash = "sha256-LgMSSnO9BeMy/KHYK+zNzcBYkOw2KfupGapARL7H0Xk=";
+        hash = "sha256-u5b7aYlOAEcjPLEWojHLFASMSCRd06eMxBM5JeXFgNg=";
         target = "aarch64-unknown-linux-musl";
       };
       x86_64-linux = {
-        hash = "sha256-QVvdEVKZm21Uw2mG+48Lb88O1t/R/eq28xNyc88es88=";
+        hash = "sha256-LLi8w5KrfVoY52e71zUPvYjUma2iXWunuq8z3BC3DLI=";
         target = "x86_64-unknown-linux-musl";
       };
     };
@@ -174,19 +174,19 @@
   };
 
   vibe-acp = {
-    version = "3.2.7";
+    version = "3.2.8";
     artifacts = {
       aarch64-darwin = {
         arch = "darwin-aarch64";
-        hash = "sha256-mXN7E6Vv4i2oDcnuAT+/fXEDKq1lsl9CtEcLgkXOI8I=";
+        hash = "sha256-fHmAvZZzEIUxlWoVs/g1GtQqIyKVreoKh7z3ns3LV+Q=";
       };
       aarch64-linux = {
         arch = "linux-aarch64";
-        hash = "sha256-/e41kEqrhPuuPyB1UZWNP+bcORiPep7L8aouYDGLwEM=";
+        hash = "sha256-aRQv2lE5EMgQQhBD8R3pR4Nji/jtByefELBv0df+FBs=";
       };
       x86_64-linux = {
         arch = "linux-x86_64";
-        hash = "sha256-UgAWYVnMjjL1gKSYdayLz+bTVCSvFrWZha9G4sVdPK8=";
+        hash = "sha256-ZZOEc2jeW5XiBOGuJqxh9sxR5jX5BmMGUqdg/enAAUU=";
       };
     };
   };

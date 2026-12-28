@@ -20,15 +20,15 @@
   };
 
   claude-desktop = {
-    version = "20.3155.1";
+    version = "20.3155.2";
     artifacts = {
       aarch64-linux = {
         arch = "arm64";
-        hash = "sha256-cgl464rlQfIKla+iNdq66eW9p1ESd1v525/yB5ScqUg=";
+        hash = "sha256-D04pnb/9nOx7yWvjzf2+TwV2+h4kVZ8wyqJ/992zzmc=";
       };
       x86_64-linux = {
         arch = "amd64";
-        hash = "sha256-tBgsN6OKmKSLSODVePSlr5fsaZT53FkKNIfuDsQnaoI=";
+        hash = "sha256-6ZmRvvOIW1AjfAq9ZSWdLFAfHU+GY478cIMg8OnbzdA=";
       };
     };
   };

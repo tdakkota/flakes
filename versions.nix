@@ -174,19 +174,19 @@
   };
 
   vibe-acp = {
-    version = "3.2.9";
+    version = "3.2.10";
     artifacts = {
       aarch64-darwin = {
         arch = "darwin-aarch64";
-        hash = "sha256-/ImC+I+g9gH7AQsV57yerdWF/Px3Inhuf3RzkbxqOiA=";
+        hash = "sha256-tigWRKzJMvmbfuUKs92d6LRBmIV3MLwNkXKqVgfs+FE=";
       };
       aarch64-linux = {
         arch = "linux-aarch64";
-        hash = "sha256-zX9YiHlU9hcwxJ8dNNOuEg5kHOhpb+i52Ujfaux7PDc=";
+        hash = "sha256-lt027cuMy45qnyyDje3EHbeQSnCGNspzy0YqTATvnoo=";
       };
       x86_64-linux = {
         arch = "linux-x86_64";
-        hash = "sha256-WyQE1kzEKYN4g9XqSGlwjKB+AHwHakPkzf0K353ypew=";
+        hash = "sha256-Rd5zhQHnO7+4VEn+m1tbCeEBuA9ictYW8wgxa992ynE=";
       };
     };
   };
